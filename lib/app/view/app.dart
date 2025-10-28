@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:practica_10/counter/counter.dart';
+import 'package:practica_10/features/tasks/presentation/pages/create_task_page.dart';
+import 'package:practica_10/features/tasks/presentation/pages/home_page.dart';
 import 'package:practica_10/l10n/l10n.dart';
 
 class App extends StatelessWidget {
@@ -16,7 +17,7 @@ class App extends StatelessWidget {
       ),
       localizationsDelegates: AppLocalizations.localizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
-      home: const CounterPage(),
+      home: const HomePage(),
     );
   }
 }
